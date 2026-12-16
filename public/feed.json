@@ -1,7 +1,41 @@
 {
-  "lastUpdated": "2026-12-16T04:52:48.416Z",
+  "lastUpdated": "2026-12-16T10:02:58.616Z",
   "count": 500,
   "articles": [
+    {
+      "id": "f6fa4f669011",
+      "title": "Lung Hin: Cantonese dining and celebrations at Marco Polo Ortigas Manila",
+      "summary": "Discover the art of authentic, premium Cantonese dining at Lung Hin, the award-winning restaurant of Marco Polo Ortigas Manila, where time-honored culinary traditions, exquisite flavors, and exceptional craftsmanship come together in an elegant setting overlooking the Metro Manila skyline.",
+      "source": "Rappler",
+      "sourceUrl": "https://www.rappler.com/brandrap/marco-polo-ortigas-manila-dining/",
+      "category": "science",
+      "score": 3,
+      "llmVerified": false,
+      "llmScore": null,
+      "llmReason": "",
+      "llmModel": null,
+      "region": "asia",
+      "location": "Philippines",
+      "imageUrl": "https://www.rappler.com/tachyon/2026/12/Lung-Hin-Main-Area-scaled.jpeg?fit=1024%2C1024",
+      "pubDate": "2026-12-16T07:51:50.000Z"
+    },
+    {
+      "id": "fac76859600f",
+      "title": "Algeria’s Olympic boxing champ Khelif wins first fight as a pro",
+      "summary": "Algerian Olympic boxing champion Imane Khelif has won her first professional fight.",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/16/algerias-olympic-boxing-champ-khelif-wins-first-fight-as-a-pro?traffic_source=rss",
+      "category": "sports",
+      "score": 4,
+      "llmVerified": false,
+      "llmScore": null,
+      "llmReason": "",
+      "llmModel": null,
+      "region": "world",
+      "location": "World",
+      "imageUrl": null,
+      "pubDate": "2026-12-16T06:16:31.000Z"
+    },
     {
       "id": "8d5267b77637",
       "title": "Algeria’s Olympic champion Imane Khelif wins first professional boxing bout",
@@ -8467,40 +8501,6 @@
       "location": "Singapore",
       "imageUrl": null,
       "pubDate": "2026-11-22T04:30:40.000Z"
-    },
-    {
-      "id": "ea7d1b82b4f8",
-      "title": "Vietnamese scholar turns love of mathematics into career at China's space science hub",
-      "summary": "A Vietnamese mathematician who nearly abandoned academia to become a teacher, twice, has pushed himself through years of rigorous research to become an associate professor at one of China's leading universities.",
-      "source": "VnExpress Int'l",
-      "sourceUrl": "https://e.vnexpress.net/news/news/education/vietnamese-scholar-turns-love-of-mathematics-into-career-at-china-s-space-science-hub-5145234.html",
-      "category": "science",
-      "score": 3,
-      "llmVerified": false,
-      "llmScore": null,
-      "llmReason": "",
-      "llmModel": null,
-      "region": "asia",
-      "location": "Vietnam",
-      "imageUrl": "https://vcdn1-english.vnecdn.net/2026/11/16/tong-bi-thu-chu-tich-nuoc-to-l-7045-5738-1794812888.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=SiNXX33fKY9d7COOWwHKGQ",
-      "pubDate": "2026-11-22T04:00:00.000Z"
-    },
-    {
-      "id": "63e836f88338",
-      "title": "5 further glimpses into the oddities of the natural world",
-      "summary": "Green iguanas are not native to Malaysia, making DNA traces detected in a Sarawak water sample an intriguing clue. (Envato Elements pic) PETALING JAYA: Sometimes the natural world announces itself spectacularly. At other times, its surprises emerge from a water sample, a cat’s meow, or a little bird with a remarkably versatile beak.",
-      "source": "Free Malaysia Today",
-      "sourceUrl": "https://www.freemalaysiatoday.com/category/leisure/2026/11/22/5-further-glimpses-into-the-oddities-of-the-natural-world",
-      "category": "nature",
-      "score": 3,
-      "llmVerified": false,
-      "llmScore": null,
-      "llmReason": "",
-      "llmModel": null,
-      "region": "asia",
-      "location": "Malaysia",
-      "imageUrl": "https://media.freemalaysiatoday.com/wp-content/uploads/2025/01/5a9eb220-green-iguana-envato-020125.webp",
-      "pubDate": "2026-11-22T01:30:00.000Z"
     }
   ]
 }
