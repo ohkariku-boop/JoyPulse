@@ -1,7 +1,41 @@
 {
-  "lastUpdated": "2026-12-27T16:53:56.515Z",
+  "lastUpdated": "2026-12-28T02:37:00.427Z",
   "count": 500,
   "articles": [
+    {
+      "id": "61e24688c2b0",
+      "title": "Woods hopes to return to majors, play more tournaments in 2027",
+      "summary": "Tiger Woods returned to competitive golf at the Hero World Challenge in the Bahamas this month, his first tournament since missing the cut at the 2024 British Open. (EPA Images pic) FLORIDA: Tiger Woods hopes to return to the major championships and play more tournaments in 2027 as he continues his latest comeback from injury, the 15-times major winner said on Sunday.",
+      "source": "Free Malaysia Today",
+      "sourceUrl": "https://www.freemalaysiatoday.com/category/sports/2026/12/28/woods-hopes-to-return-to-majors-play-more-tournaments-in-2027",
+      "category": "sports",
+      "score": 3,
+      "llmVerified": false,
+      "llmScore": null,
+      "llmReason": "",
+      "llmModel": null,
+      "region": "asia",
+      "location": "Malaysia",
+      "imageUrl": "https://media.freemalaysiatoday.com/v3/2026/12/d0a1e525-3199-4c6b-8162-352c9e764639-Tiger-Woods-EPA.jpg",
+      "pubDate": "2026-12-27T23:16:24.000Z"
+    },
+    {
+      "id": "1de0ebc16120",
+      "title": "Mistaken identity: The cross-museum hunt for a squirrel specimen now extinct in Singapore",
+      "summary": "Researchers’ effort follows discovery of mislabelled specimen in London museum.",
+      "source": "Straits Times SG",
+      "sourceUrl": "https://www.straitstimes.com/singapore/environment/mistaken-identity-the-cross-museum-hunt-for-a-squirrel-specimen-now-extinct-in-spore",
+      "category": "science",
+      "score": 4,
+      "llmVerified": false,
+      "llmScore": null,
+      "llmReason": "",
+      "llmModel": null,
+      "region": "singapore",
+      "location": "Singapore",
+      "imageUrl": null,
+      "pubDate": "2026-12-27T21:00:00.000Z"
+    },
     {
       "id": "8055310e4744",
       "title": "The changing art of social drinking",
@@ -8467,40 +8501,6 @@
       "location": "India",
       "imageUrl": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/11/30/growing-leafy-vegetables-at-home-2026-11-30-18-28-17.png",
       "pubDate": "2026-12-01T05:30:37.000Z"
-    },
-    {
-      "id": "c2b54c4c261c",
-      "title": "U.N. Releases ‘Nature Relationship Index’ to Compare Countries",
-      "summary": "A handful of rich nations are top performers on a new U.N. index that assesses human bonds with the environment. Other wealthy countries are near the bottom of the pack.",
-      "source": "NYT World",
-      "sourceUrl": "https://www.nytimes.com/2026/12/01/climate/un-nature-relationship-index.html",
-      "category": "nature",
-      "score": 3,
-      "llmVerified": false,
-      "llmScore": null,
-      "llmReason": "",
-      "llmModel": null,
-      "region": "world",
-      "location": "World",
-      "imageUrl": null,
-      "pubDate": "2026-12-01T05:01:06.000Z"
-    },
-    {
-      "id": "3a3a4979daad",
-      "title": "Anthropic unveils method to theoretically break post-quantum encryption",
-      "summary": "AI company says its discovery poses no practical threat to the security of encrypted information.",
-      "source": "Al Jazeera",
-      "sourceUrl": "https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc?traffic_source=rss",
-      "category": "science",
-      "score": 5,
-      "llmVerified": false,
-      "llmScore": null,
-      "llmReason": "",
-      "llmModel": null,
-      "region": "world",
-      "location": "World",
-      "imageUrl": null,
-      "pubDate": "2026-12-01T04:02:53.000Z"
     }
   ]
 }
