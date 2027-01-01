@@ -1,7 +1,41 @@
 {
-  "lastUpdated": "2026-12-31T17:48:10.089Z",
+  "lastUpdated": "2027-01-01T03:28:48.755Z",
   "count": 500,
   "articles": [
+    {
+      "id": "bc19dc41f326",
+      "title": "AI start-up Plaud, which runs note-taking platform, hit by cybersecurity incident in Singapore",
+      "summary": "Plaud said it discovered potential unauthorised activity in its AWS cloud storage on Dec 15.",
+      "source": "Straits Times SG",
+      "sourceUrl": "https://www.straitstimes.com/singapore/ai-start-up-plaud-which-runs-note-taking-platform-hit-by-cybersecurity-incident-in-singapore",
+      "category": "science",
+      "score": 3,
+      "llmVerified": false,
+      "llmScore": null,
+      "llmReason": "",
+      "llmModel": null,
+      "region": "singapore",
+      "location": "Singapore",
+      "imageUrl": null,
+      "pubDate": "2027-01-01T02:33:00.000Z"
+    },
+    {
+      "id": "d1fb86f28f83",
+      "title": "Curtains up: local performing arts highlights in January",
+      "summary": "A young woman trades her red robes for armour in ‘The Crimson Bride’, a Peking opera steeped in romance and intrigue. (Imperial Opera Theatre pic) PETALING JAYA: A new year is upon us, and Malaysia’s performing arts scene is kicking off 2027 with an exciting selection of theatre, dance and musical productions.",
+      "source": "Free Malaysia Today",
+      "sourceUrl": "https://www.freemalaysiatoday.com/category/leisure/2027/01/01/curtains-up-local-performing-arts-highlights-in-january",
+      "category": "arts",
+      "score": 3,
+      "llmVerified": false,
+      "llmScore": null,
+      "llmReason": "",
+      "llmModel": null,
+      "region": "asia",
+      "location": "Malaysia",
+      "imageUrl": "https://media.freemalaysiatoday.com/v3/2026/12/768ffdc6-d7df-4ecd-bc98-b22612540c4b-lifestyle-crimson-emel-pic-311226.jpg",
+      "pubDate": "2027-01-01T02:00:00.000Z"
+    },
     {
       "id": "01326b37b2ec",
       "title": "Build back better: The award-winning designs in Europe redefining architecture",
@@ -8467,40 +8501,6 @@
       "location": "China",
       "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/04/f2b146d5-ee9f-4200-b80a-bc118cd19ef5_87ae0614.jpg?itok=8q1MJMvh&v=1796374949",
       "pubDate": "2026-12-04T09:02:32.000Z"
-    },
-    {
-      "id": "e194e3c2ae50",
-      "title": "DAP only helped temple secure funds for renovation, says polls candidate",
-      "summary": "DAP's candidate for Pandungan, Michael Kong, said the party helped temples and churches apply for federal funds but was not involved in managing the money once it was disbursed. KUCHING: Sarawak DAP's Michael Kong has denied the party had any role in managing a RM173,365 temple renovation project, saying its involvement was limited to helping the temple secure federal funding.",
-      "source": "Free Malaysia Today",
-      "sourceUrl": "https://www.freemalaysiatoday.com/category/nation/2026/12/04/dap-only-helped-temple-secure-funds-for-renovation-says-polls-candidate",
-      "category": "humanity",
-      "score": 3,
-      "llmVerified": false,
-      "llmScore": null,
-      "llmReason": "",
-      "llmModel": null,
-      "region": "asia",
-      "location": "Malaysia",
-      "imageUrl": "https://media.freemalaysiatoday.com/v3/2026/12/d3f6f452-5e5d-4f29-8d58-88f4a0df5936-4-MICHAEL-KONG-DUN-PADUNGAN-DAP-CANDIDATE-PC-MOGANRAJ-FMT-04122026-copy-2.jpg",
-      "pubDate": "2026-12-04T09:00:00.000Z"
-    },
-    {
-      "id": "27ab8d6ea4f0",
-      "title": "Banks, finance watchdogs struggle to mitigate growing cyber risks",
-      "summary": "Financial firms are struggling to keep pace with rapidly evolving cyber and quantum security threats and launching joint efforts to address the risk, regulators and banking lobbying groups said on Thursday, December 3, following fresh warnings from the US National Security Agency and a number of large tech firms.",
-      "source": "Rappler",
-      "sourceUrl": "https://www.rappler.com/technology/banks-finance-watchdogs-struggle-mitigate-growing-cyber-risks/",
-      "category": "science",
-      "score": 3,
-      "llmVerified": false,
-      "llmScore": null,
-      "llmReason": "",
-      "llmModel": null,
-      "region": "asia",
-      "location": "Asia",
-      "imageUrl": "https://www.rappler.com/tachyon/2026/10/ai-reuters-2026-10-scaled.jpg?fit=449%2C449",
-      "pubDate": "2026-12-04T08:42:41.000Z"
     }
   ]
 }
